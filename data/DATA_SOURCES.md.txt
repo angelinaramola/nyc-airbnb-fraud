@@ -1,0 +1,43 @@
+# Data sources
+
+This project uses two public NYC datasets that are too large to store directly in this GitHub repository.  
+The full datasets can be downloaded from the official NYC Open Data portal using the links below.
+
+---
+
+## 1. NYC Airbnb listings data
+
+**Source:** Kaggle / New York Airbnb Open Data 2024
+https://www.kaggle.com/datasets/vrindakallu/new-york-dataset 
+**Used for:** Identifying potentially fraudulent or non‑compliant Airbnb listings in NYC.
+
+- **Original dataset:** Full NYC Airbnb listings data (large file, not stored in this repo)
+- **Sample in this repo:** `NYCAirbnb_sample.csv` in the `data/` folder
+
+> To reproduce the full analysis, download the complete NYC Airbnb dataset from its public source  
+> and place it in the `data/` folder with the filename used in the notebook.
+
+---
+
+## 2. NYC Housing Maintenance Code Violations
+
+**Source:** NYC Open Data – Housing Maintenance Code Violations 
+https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Violations/wvxf-dwi5/about_data 
+**Used for:** Linking Airbnb listings to buildings with prior code violations and potential non‑compliance.
+
+- **Original dataset:** Full Housing Maintenance Code Violations dataset (~1.4 GB, exceeds GitHub’s 100 MB limit)
+- **Sample in this repo:** `HMCV_sample.csv` in the `data/` folder
+
+> To reproduce the full analysis, download the complete Housing Maintenance Code Violations dataset  
+> from NYC Open Data and place it in the `data/` folder with the filename used in the notebook.
+
+---
+
+## Notes on reproducibility
+
+- The notebook in this repository was originally run on the **full datasets** stored locally.
+- Due to GitHub’s file size limits, only **sample datasets** are included here.
+- The structure, columns, and logic in the notebook remain the same; the samples are provided so others can:
+  - inspect the schema,
+  - understand the transformations,
+  - and run the code on a smaller subset of the data.
